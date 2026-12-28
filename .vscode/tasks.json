@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Arduino: Compile ESP32-S3 sketch",
+            "type": "shell",
+            "command": "\"C:\\Program Files\\Arduino CLI\\arduino-cli.exe\"",
+            "args": [
+                "compile",
+                "--jobs",
+                "1",
+                "--fqbn",
+                "esp32:esp32:esp32s3",
+                "${workspaceFolder}\\firmware\\WaterQualityMonitor"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "dedicated"
+            }
+        }
+    ]
+}

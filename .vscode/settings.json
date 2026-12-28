@@ -1,0 +1,12 @@
+{
+    "workbench.colorTheme": "Visual Studio 2017 Dark - C++",
+    "files.associations": {
+        "*.h": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "enabledIfIncludesResolve",
+    "code-runner.executorMapByGlob": {
+        "*.h": "echo web_ui.h is an ESP32 firmware header and is not a standalone executable."
+    },
+    "code-runner.showRunIconInEditorTitleMenu": false,
+    "code-runner.showRunCommandInEditorContextMenu": false
+}

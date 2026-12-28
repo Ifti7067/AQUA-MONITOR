@@ -1,0 +1,41 @@
+{
+    "configurations": [
+        {
+            "name": "ESP32-S3 (Arduino)",
+            "compilerPath": "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2601\\bin\\xtensa-esp32s3-elf-g++.exe",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.9\\cores\\esp32",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.9\\variants\\esp32s3",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.9\\libraries\\**",
+                "C:\\Users\\hp\\Documents\\Arduino\\libraries\\**",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.9\\include",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.9\\include\\**",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.9\\include\\freertos\\FreeRTOS-Kernel\\include",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.9\\include\\freertos\\FreeRTOS-Kernel\\include\\freertos",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.9\\include\\freertos\\esp_additions\\include",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.9\\include\\freertos\\esp_additions\\include\\freertos",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.9\\qio_qspi\\include",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32s3-libs\\3.3.9\\qio_qspi\\include\\**",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2601\\picolibc\\include",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2601\\picolibc\\include\\**",
+                "C:\\Users\\hp\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2601\\lib\\gcc\\xtensa-esp-elf\\14.2.0\\include"
+            ],
+            "defines": [
+                "ARDUINO=10607",
+                "ARDUINO_ESP32S3_DEV",
+                "ARDUINO_ARCH_ESP32",
+                "ARDUINO_BOARD=\"ESP32S3_DEV\"",
+                "ARDUINO_VARIANT=\"esp32s3\"",
+                "ESP32=ESP32"
+            ],
+            "cStandard": "c11",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "gcc-x64",
+            "compilerArgs": [
+                "-std=gnu++17"
+            ]
+        }
+    ],
+    "version": 4
+}
