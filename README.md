@@ -41,7 +41,7 @@ The project focuses on affordable hardware integration, real-time data acquisiti
 | Wi-Fi Access Point | Creates a local wireless network using ESP32-S3. |
 | Web-Based Dashboard | Provides browser-based monitoring and system controls. |
 | OLED Display | Displays essential sensor readings locally. |
-| Sensor Calibration | Supports pH and TDS calibration. |
+| Sensor Calibration | Supports pH, Turbidity, Temperature and TDS calibration. |
 | Temperature Compensation | Applies temperature compensation to TDS measurements. |
 | Analytics | Provides visual summaries of sensor measurements. |
 | Historical Readings | Displays measurement history during the dashboard session. |
