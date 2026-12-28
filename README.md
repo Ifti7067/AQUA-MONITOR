@@ -237,11 +237,10 @@ The dashboard provides the following sections:
 
 ### Step 1: Clone the Repository
 
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-
+git clone https://github.com/Ifti7067/AQUA-MONITOR.git
 Navigate to the project directory:
 
-cd YOUR-REPOSITORY
+cd AQUA-MONITOR
 
 ### Step 2: Install Required Libraries
 
